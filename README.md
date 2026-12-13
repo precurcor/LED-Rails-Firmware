@@ -1,8 +1,8 @@
 # Victorian Train Tracker | ESP32-S3 firmware
 
-[**R9 controller**](victoria/README.md) | [PlatformIO project](victoria/firmware) | [Build and testing](victoria/FIRMWARE.md)
+[**R10 controller**](victoria/README.md) | [PlatformIO project](victoria/firmware) | [Build and testing](victoria/FIRMWARE.md)
 
-Use the **[victoria](victoria/)** directory for the 2,572-LED Victorian board. [The project handoff](https://github.com/precurcor/Victoria-Live-Train-Map/blob/main/victoria/HANDOFF.md) links all three repositories and the simulator plan. The material below is the original Kea Studios project.
+Use the **[victoria](victoria/)** directory for the 2,573-LED Victorian board. [The project handoff](https://github.com/precurcor/Victoria-Live-Train-Map/blob/victoria-r10/victoria/HANDOFF.md) links all three repositories and the simulator plan. The material below is the original Kea Studios project.
 
 ---
 
