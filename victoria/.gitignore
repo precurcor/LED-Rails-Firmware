@@ -1,0 +1,10 @@
+firmware/.pio/
+firmware/compile_commands.json
+firmware/include/Local.h
+.env
+*.bin
+*.elf
+*.map
+controller-test
+controller-test.exe
+__pycache__/
