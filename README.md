@@ -1,5 +1,7 @@
 # Victorian Train Tracker | ESP32-S3 firmware
 
+[R10.4 hardware](https://github.com/precurcor/Victoria-Live-Train-Map/tree/victoria-r10/victoria/R10.4) uses the same 2,573 LED addresses and GPIO assignments. Pair the R10.2 ten-second [server](https://github.com/precurcor/LED-Rails-Backend/tree/victoria-r10/victoria) with this controller. The firmware keeps both LED banks and OLED boost disabled until commissioning.
+
 [**R10 controller**](victoria/README.md) | [PlatformIO project](victoria/firmware) | [Build and testing](victoria/FIRMWARE.md)
 
 Use the **[victoria](victoria/)** directory for the 2,573-LED Victorian board. [The project handoff](https://github.com/precurcor/Victoria-Live-Train-Map/blob/victoria-r10/victoria/HANDOFF.md) links all three repositories and the simulator plan. The material below is the original Kea Studios project.
